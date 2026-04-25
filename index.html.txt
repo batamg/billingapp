@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gallabook Billing</title>
+</head>
+<body>
+
+<h1>Welcome to Gallabook Billing</h1>
+<p>My first project</p>
+
+</body>
+</html>
